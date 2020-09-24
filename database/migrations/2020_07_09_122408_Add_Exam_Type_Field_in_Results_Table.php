@@ -14,7 +14,7 @@ class AddExamTypeFieldInResultsTable extends Migration
     public function up()
     {
         Schema::table('tableresults', function (Blueprint $table) {
-            $table->enum('examType', array('Exam', 'MockExam'))->default('Exam');
+            $table->enum('examType', array('Exam', 'MockExam', "Quiz"))->default('Exam');
         });
     }
 
